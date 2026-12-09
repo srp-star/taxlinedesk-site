@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaxLineDesk: an AI front desk for small tax and bookkeeping firms</title>
+<meta name="description" content="TaxLineDesk answers the calls you miss, screens them like a tax pro would, and emails you a summary with a next step. Set up for you by a working tax preparer.">
+<style>
+  :root { --ink:#14213d; --muted:#4a5568; --line:#e2e8f0; --bg:#f7f9fc; --accent:#0f766e; --accent-dark:#0b5a54; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); line-height:1.55; background:#fff; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+  .logo { font-weight:800; font-size:20px; letter-spacing:-0.3px; }
+  .logo span { color:var(--accent); }
+  .hero { background:var(--bg); padding:64px 0 56px; }
+  h1 { font-size:clamp(30px,5vw,44px); line-height:1.15; margin:0 0 16px; letter-spacing:-0.5px; }
+  .lead { font-size:19px; color:var(--muted); max-width:640px; margin:0 0 28px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:14px 22px; border-radius:8px; font-weight:700; text-decoration:none; font-size:16px; }
+  .btn.primary { background:var(--accent); color:#fff; }
+  .btn.primary:hover { background:var(--accent-dark); }
+  .btn.ghost { border:2px solid var(--accent); color:var(--accent); }
+  .note { font-size:14px; color:var(--muted); margin-top:14px; }
+  section { padding:56px 0; border-bottom:1px solid var(--line); }
+  h2 { font-size:28px; margin:0 0 20px; letter-spacing:-0.3px; }
+  .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+  .card { border:1px solid var(--line); border-radius:10px; padding:22px; background:#fff; }
+  .card h3 { margin:0 0 8px; font-size:18px; }
+  .card p { margin:0; color:var(--muted); }
+  .step { font-weight:800; color:var(--accent); font-size:14px; text-transform:uppercase; letter-spacing:0.5px; }
+  ul.checks { list-style:none; padding:0; margin:0; columns:2; column-gap:32px; }
+  ul.checks li { padding:6px 0 6px 28px; position:relative; break-inside:avoid; }
+  ul.checks li::before { content:"✓"; position:absolute; left:0; color:var(--accent); font-weight:800; }
+  @media (max-width:640px){ ul.checks { columns:1; } }
+  .price { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; align-items:start; }
+  .price .card.big { border:2px solid var(--accent); }
+  .amount { font-size:38px; font-weight:800; margin:6px 0; }
+  .amount small { font-size:16px; color:var(--muted); font-weight:600; }
+  details { border:1px solid var(--line); border-radius:8px; padding:14px 18px; margin-bottom:10px; }
+  summary { font-weight:700; cursor:pointer; }
+  details p { color:var(--muted); margin:10px 0 0; }
+  .sample { background:var(--bg); border-left:4px solid var(--accent); padding:16px 20px; border-radius:6px; font-family: ui-monospace, Consolas, monospace; font-size:14px; white-space:pre-line; }
+  footer { padding:32px 0; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">TaxLine<span>Desk</span></div>
+  <a class="btn ghost" href="tel:+15186668627">Call the demo</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Stop losing new clients to voicemail this tax season.</h1>
+  <p class="lead">TaxLineDesk is an AI front desk for small tax and bookkeeping firms. It answers the calls you can't, asks the questions you would ask, turns away the work you don't do, and emails you a summary with a callback number and a next step.</p>
+  <div class="btns">
+    <a class="btn primary" href="tel:+15186668627">Hear it now: (518) 666-8627</a>
+    <a class="btn ghost" href="mailto:hello@taxlinedesk.com?subject=TaxLineDesk%20pilot">Start a pilot</a>
+  </div>
+  <p class="note">The demo line answers as a sample firm. Call it and pretend to be a new client.</p>
+</div></div>
+
+<section><div class="wrap">
+  <h2>How it works</h2>
+  <div class="grid3">
+    <div class="card"><div class="step">1. You miss a call</div><h3>It answers on your number</h3><p>Calls forward to it when you don't pick up, or after hours. Callers hear right away that it's an AI assistant on a recorded line.</p></div>
+    <div class="card"><div class="step">2. It screens like you would</div><h3>Tax questions, not a script</h3><p>Which years are unfiled? Personal or business? Got an IRS letter, and when is it due? It skips work you don't take and never quotes a price.</p></div>
+    <div class="card"><div class="step">3. You get the summary</div><h3>Email, minutes after the call</h3><p>Name, number, email read back letter by letter, what they need, how urgent, and the best time to call.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What lands in your inbox</h2>
+  <div class="sample">Subject: New call: Mike Torres - prior year returns
+Caller: Mike Torres
+Callback: (555) 010-0199
+Email: miketorres88@example.com
+State: Ohio
+Need: prior year returns. Hasn't filed since 2022; drives for Uber.
+Years: 2023, 2024, 2025
+Best time to call: afternoons
+OK to text: yes</div>
+  <p class="note">Sample from a test call to the demo line. Your summary also includes the full transcript.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What's included</h2>
+  <ul class="checks">
+    <li>Set up on your existing business number</li>
+    <li>Script written around your services, states and who you turn away</li>
+    <li>Discloses it's AI and that the call is recorded, every call</li>
+    <li>Stops callers who start reading out an SSN or account number</li>
+    <li>Flags IRS and state letters with near deadlines as urgent</li>
+    <li>Text back for missed calls (once your number is registered for business texting)</li>
+    <li>Summary email after every call, with transcript</li>
+    <li>Monthly 15-minute review and script changes</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Founding-pilot pricing</h2>
+  <div class="price">
+    <div class="card big">
+      <h3>Pilot</h3>
+      <div class="amount">$199<small>/month</small></div>
+      <p>Plus $500 one-time setup. Three-month minimum, then month to month.</p>
+    </div>
+    <div class="card">
+      <h3>The guarantee</h3>
+      <p>If it doesn't catch at least one real lead in your first month, your first month is refunded.</p>
+    </div>
+  </div>
+  <p class="note">Pilot pricing is for the first firms only.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Do I need a new phone number?</summary><p>No. Your number stays the same. Calls you don't answer, or calls after hours, forward to the assistant.</p></details>
+  <details><summary>Will callers know it's not a person?</summary><p>Yes. The first sentence says it's a virtual assistant on a recorded line. If asked, it says plainly that it's an AI.</p></details>
+  <details><summary>What about client data?</summary><p>It doesn't ask for Social Security numbers, bank details or account numbers, and it stops callers who start to give one. Each firm's calls are kept in a separate account, and the service agreement says what's stored and for how long.</p></details>
+  <details><summary>Does it book appointments?</summary><p>It can send good-fit callers your booking link. It never promises a time you haven't set.</p></details>
+  <details><summary>How long does setup take?</summary><p>About a week: a short call about your services, then test calls before it goes live.</p></details>
+  <details><summary>Who's behind it?</summary><p>A working tax preparer in New York who built it for his own practice first, then for other small firms.</p></details>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Hear it before you decide</h2>
+  <div class="btns">
+    <a class="btn primary" href="tel:+15186668627">Call the demo: (518) 666-8627</a>
+    <a class="btn ghost" href="mailto:hello@taxlinedesk.com?subject=TaxLineDesk%20pilot">Start a pilot</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">TaxLineDesk is a service of Evergreen Accounting Solutions LLC. Not affiliated with the IRS.</div></footer>
+</body>
+</html>
